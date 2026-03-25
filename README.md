@@ -1,4 +1,4 @@
-# PrepPilot
+# PrepBuddy
 
 AI-powered job prep coach — manage your job search, track skills and goals, practice for interviews, and stay accountable with a prep partner.
 
@@ -52,8 +52,8 @@ LLM routing in `app/services/llm.py`:
 **Prerequisites:** Python 3.13+, [uv](https://docs.astral.sh/uv/), Docker
 
 ```bash
-git clone https://github.com/Prathamisok/PrepPilot
-cd PrepPilot
+git clone https://github.com/Manya1609/PrepBuddy
+cd PrepBuddy
 uv sync
 ```
 
