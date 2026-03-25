@@ -1,0 +1,41 @@
+[project]
+name = "duoassistant"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.133.1",
+    "uvicorn>=0.41.0",
+    "sqlalchemy[asyncio]>=2.0.47",
+    "sqlmodel>=0.0.21",
+    "asyncpg>=0.30.0",
+    "alembic>=1.14.0",
+    "pydantic-settings>=2.13.1",
+    "python-jose[cryptography]>=3.3.0",
+    "passlib[bcrypt]>=1.7.4",
+    "python-multipart>=0.0.20",
+    "qdrant-client>=1.13.0",
+    "pydantic[email]>=2.12.5",
+    "bcrypt<4.0",
+    "sentence-transformers>=5.2.3",
+    "boto3>=1.42.58",
+    "langchain-text-splitters>=1.1.1",
+    "langgraph>=1.0.9",
+    "langchain-anthropic>=0.3",
+    "langchain-core>=0.3",
+    "streamlit>=1.54.0",
+    "langchain>=1.2.10",
+    "langchain-aws>=1.3.1",
+    "langchain-openai>=1.1.10",
+    "pypdf>=6.7.4",
+    "langchain-community>=0.3",
+    "tavily-python>=0.5",
+    "langchain-mcp-adapters>=0.1",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.0.2",
+    "pytest-asyncio>=1.3.0",
+]
